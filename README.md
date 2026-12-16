@@ -4,6 +4,12 @@
 
 An interactive Python dashboard for exploring quantum randomness through Qiskit circuit simulation, generating random outcomes, and comparing simulated quantum results with classical pseudorandom number generation.
 
+## 🚀 Live Demo
+
+**Try the application:** [Quantum Randomness Dashboard](PASTE_YOUR_STREAMLIT_APP_URL_HERE)
+
+Explore quantum coin flips, random bit generation, dice simulation, random item selection, statistical analysis, and downloadable PDF reports.
+
 ## 1. Project Overview
 
 The **Quantum Randomness Dashboard** is an educational application designed to explore quantum computing and randomness through interactive experiments.
