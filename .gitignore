@@ -1,0 +1,36 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated experiment data
+# Uncomment if you don't want to publish experiment records
+# data/experiments.csv
+# data/outcomes.csv
+
+
+# Experiment-generated data
+data/*.csv
+
+# Keep the data folder in Git
+!data/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
